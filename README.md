@@ -35,12 +35,12 @@ No-loss lottery on TON: deposits stay withdrawable, and the yield goes to a week
 
 ### Experience
 
-**Senior Salesforce Developer** · Enterprise CPQ, data center industry
+**Senior Salesforce Developer** · Enterprise CPQ, data center industry\
 Owns the customer portal end to end: LWC, Apex and CPQ order flows.
 
 `LWC` `Apex` `CPQ` `Experience Cloud`
 
-**Salesforce Consultant** · Automotive dealer groups, North America
+**Salesforce Consultant** · Automotive dealer groups, North America\
 Delivered full CRM implementations, from requirements through handoff to the dev team.
 
 `CRM` `Requirements` `Team lead`
