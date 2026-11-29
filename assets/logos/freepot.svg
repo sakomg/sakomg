@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2EC9E8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1AAAC8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect x="10" y="10" width="180" height="180" rx="38" ry="38" fill="url(#bg)"/>
+  <!-- Dice dots (5-dot pattern: 4 corners + center) -->
+  <circle cx="68" cy="68" r="13" fill="white"/>
+  <circle cx="132" cy="68" r="13" fill="white"/>
+  <circle cx="100" cy="100" r="13" fill="white"/>
+  <circle cx="68" cy="132" r="13" fill="white"/>
+  <circle cx="132" cy="132" r="13" fill="white"/>
+</svg>
