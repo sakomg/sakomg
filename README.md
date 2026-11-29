@@ -1,3 +1,4 @@
+<!-- Generated from profile.json in sakomg/sakomg.github.io. Edit it there: changes made here are overwritten. -->
 ## Alexander Komegunov
 
 Senior Salesforce developer. I also build and run automated trading systems.
