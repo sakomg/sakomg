@@ -16,8 +16,8 @@ Hedged multi-strategy trading on Lighter, running 24/7.
 
 `Node.js` `Lighter` `Perps` `React`
 
-<img src="assets/logos/basisdeck.svg" width="20" height="20" align="absmiddle" alt=""> **[basisdeck](https://basisdeck.com)**, Jun 2026 – now\
-Delta-neutral DEX-to-perp arbitrage across several chains and exchanges, live with clients.
+<img src="assets/logos/basisdeck.svg" width="20" height="20" align="absmiddle" alt=""> **basisdeck**, Jun 2026 – now\
+Delta-neutral DEX-to-perp arbitrage engine across several chains and exchanges.
 
 `Node.js` `TON` `EVM` `Perps` `Vue`
 
@@ -26,8 +26,8 @@ No-loss lottery on TON as a Telegram Mini App.
 
 `Tact` `TON` `React`
 
-<img src="assets/logos/prototon.svg" width="20" height="20" align="absmiddle" alt=""> **[Prototon](https://prototon.xyz)**, Aug 2025 – now\
-CEX/DEX arbitrage on TON, profitable for over a year. Clients provide liquidity and share the profit.
+<img src="assets/logos/prototon.svg" width="20" height="20" align="absmiddle" alt=""> **Prototon**, Aug 2025 – now\
+CEX/DEX arbitrage engine on TON.
 
 `TON` `DeFi` `Node.js` `Vue`
 
