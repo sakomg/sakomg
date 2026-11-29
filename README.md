@@ -1,4 +1,4 @@
-<!-- Generated from profile.json in sakomg/sakomg.github.io. Edit it there: changes made here are overwritten. -->
+<!-- Generated from content/ in sakomg/sakomg.github.io. Edit it there: changes made here are overwritten. -->
 ## Alexander Komegunov
 
 Senior Salesforce developer. I also build and run automated trading systems.
@@ -37,7 +37,7 @@ CEX/DEX arbitrage engine on TON.
 ### Experience
 
 <img src="assets/logos/salesforce.svg" width="20" height="20" align="absmiddle" alt=""> **Senior Salesforce Developer**, Jul 2024 – now\
-A multi-year program with a large team for a US data center provider. I work on the B2B customer portal, built from scratch, and on the move from a legacy product solution to Salesforce CPQ and its fulfillment process, through go-live and support.
+A large Salesforce project in the data center domain for a US provider. In a team of several developers I built the production B2B customer portal from scratch. I develop core features, among them the retry mechanism and the complex ordering process on Salesforce CPQ.
 
 `Salesforce CPQ` `Experience Cloud` `LWC` `Apex`
 
