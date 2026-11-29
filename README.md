@@ -7,27 +7,27 @@ Senior Salesforce developer. I also build and run automated trading systems.
 ### Projects
 
 <img src="assets/logos/stashboard.svg" width="20" height="20" align="absmiddle" alt=""> **[Stashboard](https://github.com/sakomg/stashboard)**, Nov 2026 – now\
-Open-source, self-hosted crypto portfolio. Exchanges, EVM, Solana and TON wallets and DeFi positions in one read-only net worth, with history and heat signals.
+Open-source, self-hosted crypto portfolio across exchanges, wallets and DeFi.
 
 `TypeScript` `SQLite` `Docker`
 
 <img src="assets/logos/lighter-engine.svg" width="20" height="20" align="absmiddle" alt=""> **Lighter Engine**, Sep 2026 – now\
-Hedged multi-strategy trading on Lighter, running 24/7. Each strategy has its own account, and every position is hedged.
+Hedged multi-strategy trading on Lighter, running 24/7.
 
 `Node.js` `Lighter` `Perps` `React`
 
 <img src="assets/logos/basisdeck.svg" width="20" height="20" align="absmiddle" alt=""> **[basisdeck](https://basisdeck.com)**, Jun 2026 – now\
-Delta-neutral DEX-to-perp arbitrage, live with clients. Buys a token on a DEX below its perp price and shorts the same size, so the profit is locked in at entry.
+Delta-neutral DEX-to-perp arbitrage across several chains and exchanges, live with clients.
 
 `Node.js` `TON` `EVM` `Perps` `Vue`
 
 <img src="assets/logos/freepot.svg" width="20" height="20" align="absmiddle" alt=""> **Freepot**, May – Jun 2026\
-No-loss lottery on TON as a Telegram Mini App. Deposits stay withdrawable, and the yield goes to a weekly winner.
+No-loss lottery on TON as a Telegram Mini App.
 
 `Tact` `TON` `React`
 
 <img src="assets/logos/prototon.svg" width="20" height="20" align="absmiddle" alt=""> **[Prototon](https://prototon.xyz)**, Aug 2025 – now\
-CEX/DEX arbitrage on TON, profitable for over a year. Clients provide liquidity and get a share of the profit, with a dashboard and a Telegram message after every trade.
+CEX/DEX arbitrage on TON, profitable for over a year. Clients provide liquidity and share the profit.
 
 `TON` `DeFi` `Node.js` `Vue`
 
