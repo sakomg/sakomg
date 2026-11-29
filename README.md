@@ -35,15 +35,15 @@ No-loss lottery on TON: deposits stay withdrawable, and the yield goes to a week
 
 ### Experience
 
-**Senior Salesforce Developer** · Enterprise CPQ, data center industry\
-Owns the customer portal end to end: LWC, Apex and CPQ order flows.
+<img src="assets/logos/salesforce.svg" width="20" height="20" align="absmiddle" alt=""> **Senior Salesforce Developer** · Salesforce CPQ, data center industry\
+Built a B2B customer portal from scratch. Moved the business from a legacy product solution to the Salesforce CPQ package and its fulfillment process, through go-live and support.
 
-`LWC` `Apex` `CPQ` `Experience Cloud`
+`Salesforce CPQ` `Experience Cloud` `LWC` `Apex`
 
-**Salesforce Consultant** · Automotive dealer groups, North America\
-Delivered full CRM implementations, from requirements through handoff to the dev team.
+<img src="assets/logos/salesforce.svg" width="20" height="20" align="absmiddle" alt=""> **Salesforce Developer → Team Lead** · Automotive dealer groups, North America\
+Built tools for dealership managers, consultants and staff, plus Node.js services for integrations, PDF generation and whatever hit Salesforce limits. Grew into team lead, assigning work since I knew the domain best.
 
-`CRM` `Requirements` `Team lead`
+`Apex` `LWC` `Node.js` `Integrations` `Team lead`
 
 ---
 
